@@ -1,0 +1,24 @@
+# Python standard ignores
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model binaries
+model_artifacts.joblib
+
+# User exclusions: reports and report generation scripts
+Bao_Cao_Nghien_Cuu_Breakdown.docx
+export_to_word.py
+se_metrics.txt
+
+# Reference research papers
+*.pdf
+
+# Generated static images/figures
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.gif
